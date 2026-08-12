@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS categories (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(80) NOT NULL,
+  UNIQUE KEY uq_categories_name (name)
+) ENGINE=InnoDB;
